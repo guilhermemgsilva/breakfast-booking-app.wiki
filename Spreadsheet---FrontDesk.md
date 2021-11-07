@@ -1,4 +1,3 @@
-# Spreadsheet - FrontDesk
 When the user is logged in, if the profile is from a front desk worker so the people will see this page.
 
 ###  This is a preview to the desktop version of spreadsheet - frontdesk page
