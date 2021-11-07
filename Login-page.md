@@ -1,4 +1,3 @@
-# Login Page
 Login page is a simple page with form to login the sistem. There is only a header and a background photo.
 
 ### This is a preview to the desktop version of login page
